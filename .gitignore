@@ -1,0 +1,63 @@
+
+---
+
+# ✅ **🛑 .gitignore (Full Stack Optimized)**
+
+```gitignore
+# Node modules
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+
+# Environment variables
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build folders
+dist/
+build/
+
+# Coverage
+coverage/
+
+# VS Code
+.vscode/
+
+# Mac system files
+.AppleDouble
+.LSOverride
+
+# Windows system files
+ehthumbs.db
+
+# Optional npm cache
+.npm
+
+# Parcel cache
+.cache
+
+# Next.js
+.next/
+
+# Frontend build
+frontend/build/
+
+# Backend uploads (if any)
+backend/uploads/
+
+# Admin build
+admin/build/
